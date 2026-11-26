@@ -1,8 +1,8 @@
-package avaliacao.segunda.unidade.dto;
-
-import avaliacao.segunda.unidade.model.Sessao;
+package ucsal.filme.dto;
 
 import java.time.LocalDateTime;
+
+import ucsal.filme.model.Sessao;
 
 public record SessaoResponse(Integer id, LocalDateTime dataHora, String sala, Integer filmeId) {
 

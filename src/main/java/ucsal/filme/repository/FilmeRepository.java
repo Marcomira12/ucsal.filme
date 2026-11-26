@@ -1,7 +1,8 @@
-package avaliacao.segunda.unidade.repository;
+package ucsal.filme.repository;
 
-import avaliacao.segunda.unidade.model.Filme;
 import org.springframework.data.jpa.repository.JpaRepository;
+
+import ucsal.filme.model.Filme;
 
 public interface FilmeRepository extends JpaRepository<Filme, Integer> {
 }

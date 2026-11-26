@@ -1,6 +1,6 @@
-package avaliacao.segunda.unidade.dto;
+package ucsal.filme.dto;
 
-import avaliacao.segunda.unidade.model.Filme;
+import ucsal.filme.model.Filme;
 
 public record FilmeResponse(Integer id, String titulo, Integer duracao) {
 

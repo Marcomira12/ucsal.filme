@@ -1,13 +1,14 @@
-package avaliacao.segunda.unidade.service;
+package ucsal.filme.service;
 
-import avaliacao.segunda.unidade.dto.FilmeRequest;
-import avaliacao.segunda.unidade.dto.FilmeResponse;
-import avaliacao.segunda.unidade.dto.SessaoResponse;
-import avaliacao.segunda.unidade.exception.RecursoNaoEncontradoException;
-import avaliacao.segunda.unidade.model.Filme;
-import avaliacao.segunda.unidade.repository.FilmeRepository;
-import avaliacao.segunda.unidade.repository.SessaoRepository;
 import lombok.RequiredArgsConstructor;
+import ucsal.filme.dto.FilmeRequest;
+import ucsal.filme.dto.FilmeResponse;
+import ucsal.filme.dto.SessaoResponse;
+import ucsal.filme.exception.RecursoNaoEncontradoException;
+import ucsal.filme.model.Filme;
+import ucsal.filme.repository.FilmeRepository;
+import ucsal.filme.repository.SessaoRepository;
+
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

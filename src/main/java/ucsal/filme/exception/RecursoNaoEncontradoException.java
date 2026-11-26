@@ -1,4 +1,4 @@
-package avaliacao.segunda.unidade.exception;
+package ucsal.filme.exception;
 
 public class RecursoNaoEncontradoException extends RuntimeException {
 

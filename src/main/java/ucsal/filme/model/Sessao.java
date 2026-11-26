@@ -1,4 +1,4 @@
-package avaliacao.segunda.unidade.model;
+package ucsal.filme.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

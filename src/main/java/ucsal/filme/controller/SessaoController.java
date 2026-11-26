@@ -1,9 +1,10 @@
-package avaliacao.segunda.unidade.controller;
+package ucsal.filme.controller;
 
-import avaliacao.segunda.unidade.dto.SessaoRequest;
-import avaliacao.segunda.unidade.dto.SessaoResponse;
-import avaliacao.segunda.unidade.service.SessaoService;
 import lombok.RequiredArgsConstructor;
+import ucsal.filme.dto.SessaoRequest;
+import ucsal.filme.dto.SessaoResponse;
+import ucsal.filme.service.SessaoService;
+
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 

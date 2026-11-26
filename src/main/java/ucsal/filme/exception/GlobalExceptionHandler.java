@@ -1,4 +1,4 @@
-package avaliacao.segunda.unidade.exception;
+package ucsal.filme.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

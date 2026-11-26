@@ -1,4 +1,4 @@
-package avaliacao.segunda.unidade.dto;
+package ucsal.filme.dto;
 
 import java.time.LocalDateTime;
 
